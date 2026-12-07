@@ -1,0 +1,1 @@
+The migration passed in staging, so I ran it on prod and locked the users table for 40 minutes — staging had 12 rows, prod has 12 million.
